@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+option csharp_namespace = "Ledger.API.Protos";
+
+package ledger;
+
+service LedgerService {
+  rpc GetBalance (BalanceRequest) returns (BalanceResponse);
+}
+
+message BalanceRequest {
+  string account_id = 1;
+}
+
+message BalanceResponse {
+  double amount = 1;
+  string currency = 2;
+}

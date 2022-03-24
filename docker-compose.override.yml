@@ -1,0 +1,8 @@
+version: '3.4'
+
+services:
+  ledger.api:
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - EventStore__ConnectionString=esdb://eventstore:2113?tls=false
+      - Mongo__ConnectionString=mongodb://mongo:27017

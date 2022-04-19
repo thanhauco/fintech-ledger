@@ -1,6 +1,10 @@
-var builder = WebApplication.CreateBuilder(args);
-builder.Services.AddControllers();
-builder.Services.AddMassTransit(x => x.UsingRabbitMq());
-var app = builder.Build();
-app.MapControllers();
-app.Run();
+builder.Services.AddMassTransit(x =>
+{
+    x.AddSagaStateMachine<TransferStateMachine, SagaState>()
+     .MongoDbRepository(r =>
+     {
+         r.Connection = "mongodb://mongo";
+         r.DatabaseName = "sagas";
+     });
+    x.UsingRabbitMq();
+});

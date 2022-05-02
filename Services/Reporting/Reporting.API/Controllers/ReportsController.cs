@@ -1,1 +1,1 @@
-return File(pdf, "application/pdf");
+return File(xlsx, "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet");

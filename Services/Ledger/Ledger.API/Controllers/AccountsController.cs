@@ -1,4 +1,6 @@
-if (await _featureManager.IsEnabledAsync("NewLedger"))
+[ResponseCache(Duration = 60)]
+[HttpGet("{id}")]
+public async Task<IActionResult> Get(Guid id)
 {
-    // Use new logic
+    // ...
 }

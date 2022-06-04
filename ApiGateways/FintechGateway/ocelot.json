@@ -1,16 +1,1 @@
-{
-  "Routes": [
-    {
-      "DownstreamPathTemplate": "/api/{everything}",
-      "DownstreamScheme": "http",
-      "DownstreamHostAndPorts": [
-        {
-          "Host": "ledger.api",
-          "Port": 80
-        }
-      ],
-      "UpstreamPathTemplate": "/api/ledger/{everything}",
-      "UpstreamHttpMethod": [ "Get", "Post" ]
-    }
-  ]
-}
+{"RateLimitOptions": {"EnableRateLimiting": true, "Period": "1s", "Limit": 10}}

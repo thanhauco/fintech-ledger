@@ -1,1 +1,1 @@
-app.UseMiddleware<AuditMiddleware>();
+s.AddOcelot();

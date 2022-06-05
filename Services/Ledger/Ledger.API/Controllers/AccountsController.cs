@@ -1,6 +1,2 @@
-[ResponseCache(Duration = 60)]
-[HttpGet("{id}")]
-public async Task<IActionResult> Get(Guid id)
-{
-    // ...
-}
+[ApiVersion("1.0")]
+[Route("api/v{version:apiVersion}/[controller]")]

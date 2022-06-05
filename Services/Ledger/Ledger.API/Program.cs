@@ -1,2 +1,3 @@
-app.UseSwagger();
-app.UseSwaggerUI(c => c.SwaggerEndpoint("/swagger/v1/swagger.json", "Ledger API v1"));
+builder.Services.AddHealthChecks()
+    .AddMongoDb(builder.Configuration["Mongo:ConnectionString"])
+    .AddEventStore(builder.Configuration["EventStore:ConnectionString"]);

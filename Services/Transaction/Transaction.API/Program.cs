@@ -1,2 +1,1 @@
-app.UseSwagger();
-app.UseSwaggerUI();
+services.AddHttpClient();

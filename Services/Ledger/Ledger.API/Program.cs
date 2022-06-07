@@ -1,3 +1,3 @@
-builder.Services.AddHealthChecks()
-    .AddMongoDb(builder.Configuration["Mongo:ConnectionString"])
-    .AddEventStore(builder.Configuration["EventStore:ConnectionString"]);
+services.AddHttpClient("Identity")
+    .AddPolicyHandler(HttpPolicyExtensions.HandleTransientHttpError()
+        .WaitAndRetryAsync(3, retryAttempt => TimeSpan.FromSeconds(Math.Pow(2, retryAttempt))));

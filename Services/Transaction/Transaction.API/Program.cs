@@ -1,1 +1,1 @@
-services.AddHttpClient();
+builder.Services.AddOpenTelemetryTracing(b => b.AddJaegerExporter());

@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ledger-api
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: ledger-api
+  template:
+    metadata:
+      labels:
+        app: ledger-api
+    spec:
+      containers:
+      - name: ledger-api
+        image: ledger.api:latest
+        ports:
+        - containerPort: 80
+        env:
+        - name: EventStore__ConnectionString
+          value: "esdb://eventstore-cluster:2113?tls=false"

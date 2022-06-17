@@ -1,0 +1,19 @@
+replicaCount: 3
+
+image:
+  repository: fintech
+  pullPolicy: IfNotPresent
+  tag: ""
+
+service:
+  type: ClusterIP
+  port: 80
+
+ingress:
+  enabled: true
+  className: "nginx"
+  hosts:
+    - host: fintech.local
+      paths:
+        - path: /
+          pathType: ImplementationSpecific

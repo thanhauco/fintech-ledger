@@ -1,5 +1,1 @@
-# Fintech Ledger
-
-![CI](https://github.com/thanhauco/fintech-ledger/workflows/CI/badge.svg)
-
-High-performance ledger system.
+Istio service mesh configured for mTLS and traffic management.

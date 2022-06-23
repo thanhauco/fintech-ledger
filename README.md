@@ -1,1 +1,1 @@
-Istio service mesh configured for mTLS and traffic management.
+HPA configured for Ledger API.

@@ -1,16 +1,6 @@
-using MongoDB.Driver;
-
-public class AccountReadRepository : IAccountReadRepository
+public AccountReadRepository(IMongoDatabase database, IConfiguration config)
 {
-    private readonly IMongoCollection<AccountReadModel> _collection;
-
-    public AccountReadRepository(IMongoDatabase database)
-    {
-        _collection = database.GetCollection<AccountReadModel>("accounts");
-    }
-
-    public async Task<AccountReadModel> GetByIdAsync(Guid id)
-    {
-        return await _collection.Find(x => x.Id == id).FirstOrDefaultAsync();
-    }
+    var readReplicaUrl = config["ReadReplica"];
+    var client = new MongoClient(readReplicaUrl);
+    _collection = client.GetDatabase("ledger").GetCollection<AccountReadModel>("accounts");
 }

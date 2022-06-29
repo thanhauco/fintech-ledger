@@ -1,4 +1,10 @@
-  seq:
-    image: datalust/seq:latest
-    ports:
-      - "5341:80"
+  eventstore-node1:
+    image: eventstore/eventstore
+    environment:
+      - EVENTSTORE_CLUSTER_SIZE=3
+      - EVENTSTORE_NODE_IP=eventstore-node1
+  eventstore-node2:
+    image: eventstore/eventstore
+    environment:
+      - EVENTSTORE_CLUSTER_SIZE=3
+      - EVENTSTORE_GOSSIP_SEED=eventstore-node1:2113

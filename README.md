@@ -1,1 +1,1 @@
-HPA configured for Ledger API.
+Security checks enabled with SonarCloud.

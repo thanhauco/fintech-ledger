@@ -1,1 +1,1 @@
-Security checks enabled with SonarCloud.
+Dependabot configured.

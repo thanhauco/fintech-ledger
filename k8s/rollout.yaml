@@ -1,0 +1,11 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Rollout
+metadata:
+  name: ledger-rollout
+spec:
+  replicas: 3
+  strategy:
+    blueGreen:
+      activeService: ledger-active
+      previewService: ledger-preview
+      autoPromotionEnabled: false

@@ -1,0 +1,15 @@
+apiVersion: flagger.app/v1beta1
+kind: Canary
+metadata:
+  name: ledger
+spec:
+  targetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: ledger
+  service:
+    port: 80
+  analysis:
+    interval: 1m
+    threshold: 5
+    stepWeight: 10

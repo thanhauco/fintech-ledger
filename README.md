@@ -1,1 +1,1 @@
-Blue-green setup with Argo Rollouts.
+Canary analysis setup with Flagger.

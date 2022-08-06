@@ -1,3 +1,3 @@
 ## API Reference
 
-Detailed API documentation.
+Updated endpoints including v1 and v2.

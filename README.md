@@ -1,1 +1,1 @@
-Canary analysis setup with Flagger.
+Sticky sessions enabled for stateful connections.

@@ -1,0 +1,1 @@
+await _logger.LogActivity(user.Id, "Login");

@@ -1,1 +1,1 @@
-Sticky sessions enabled for stateful connections.
+Rate limiting updated with whitelisting.

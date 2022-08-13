@@ -1,1 +1,1 @@
-{"RateLimitOptions": {"EnableRateLimiting": true, "Period": "1s", "Limit": 10}}
+{"RateLimitOptions": {"ClientWhitelist": ["admin-client"], "EnableRateLimiting": true}}

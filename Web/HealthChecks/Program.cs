@@ -1,5 +1,1 @@
-var builder = WebApplication.CreateBuilder(args);
-builder.Services.AddHealthChecksUI().AddInMemoryStorage();
-var app = builder.Build();
-app.MapHealthChecksUI();
-app.Run();
+app.MapHealthChecksUI(config => config.UIPath = "/health-ui");

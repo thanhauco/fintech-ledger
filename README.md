@@ -1,1 +1,3 @@
-Rate limiting updated with whitelisting.
+# Fintech Ledger
+
+Completed 2022 implementation.
